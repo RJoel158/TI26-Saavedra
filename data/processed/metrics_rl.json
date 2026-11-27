@@ -1,0 +1,70 @@
+{
+  "n_episodes": 8000,
+  "gamma": 0.95,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "t_max": 20,
+  "random_state": 42,
+  "eval_episodes": 1000,
+  "eval_mean_reward_mc": 52.875,
+  "eval_std_reward_mc": 26.5217,
+  "eval_breach_rate_mc": 0.002,
+  "eval_accuracy_action_mc": 0.704412,
+  "eval_monitor_rate_mc": 0.011207,
+  "baseline_rewards": {
+    "random": -24.559,
+    "always_allow": -39.462,
+    "always_block": 35.187
+  },
+  "baseline_breach_rates": {
+    "random": 0.703,
+    "always_allow": 1.0,
+    "always_block": 0.0
+  },
+  "baseline_accuracy": {
+    "random": 0.503168,
+    "always_allow": 0.479979,
+    "always_block": 0.51995
+  },
+  "optimal_policy_summary": {
+    "inspeccionado_0": {
+      "riesgo_0": {
+        "alerta_0": "Permitir",
+        "alerta_1": "Permitir",
+        "alerta_2": "Monitorear"
+      },
+      "riesgo_1": {
+        "alerta_0": "Bloquear",
+        "alerta_1": "Bloquear",
+        "alerta_2": "Bloquear"
+      },
+      "riesgo_2": {
+        "alerta_0": "Bloquear",
+        "alerta_1": "Bloquear",
+        "alerta_2": "Bloquear"
+      }
+    },
+    "inspeccionado_1": {
+      "riesgo_0": {
+        "alerta_0": "Permitir",
+        "alerta_1": "Permitir",
+        "alerta_2": "Permitir"
+      },
+      "riesgo_1": {
+        "alerta_0": "Bloquear",
+        "alerta_1": "Bloquear",
+        "alerta_2": "Bloquear"
+      },
+      "riesgo_2": {
+        "alerta_0": "Bloquear",
+        "alerta_1": "Bloquear",
+        "alerta_2": "Bloquear"
+      }
+    },
+    "action_counts_across_18_states": {
+      "Permitir": 5,
+      "Monitorear": 1,
+      "Bloquear": 12
+    }
+  }
+}
