@@ -45,8 +45,8 @@ Final_TecEmer_SaavedraJoel/
 │   └── 06_model_comparison.ipynb
 └── docs/
     ├── figures/               # Gráficas generadas (16 figuras PNG a 150 dpi)
-    ├── informe_final.pdf      # Informe técnico completo (19 páginas)
-    └── presentacion.pdf       # Presentación ejecutiva para defensa (12 diapositivas)
+    ├── informe_final.pdf      # Informe técnico completo (16 páginas)
+    └── presentacion.pdf       # Presentación ejecutiva para defensa (10 diapositivas)
 ```
 
 ---
